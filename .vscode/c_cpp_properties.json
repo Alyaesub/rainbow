@@ -1,0 +1,15 @@
+//fichier de config pour que vsc sache ou est le path de openSSL
+{
+  "configurations": [
+    {
+      "name": "Mac",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/opt/homebrew/Cellar/openssl@3/3.4.1/include"
+      ],
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c17"
+    }
+  ],
+  "version": 4
+}
